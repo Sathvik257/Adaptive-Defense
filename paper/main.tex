@@ -131,7 +131,7 @@ The U-CADT architecture executes in four sequential stages, illustrated in Fig.~
 \subsection{Uncertainty-Aware Deep Autoencoder}
 Let $w_t \in \mathbb{R}^D$ denote an input window. The symmetrical autoencoder comprises an encoder $f_\theta$ and decoder $g_\phi$:
 \begin{equation}
-D \xrightarrow{\text{ReLU}} \lfloor D/2 \rfloor \xrightarrow{\text{ReLU}} \lfloor D/4 \rfloor \xrightarrow{\text{Linear}} Z \xrightarrow{\text{ReLU}} \lfloor D/4 \rfloor \xrightarrow{\text{ReLU}} \lfloor D/2 \rfloor \xrightarrow{\text{Sigmoid}} D
+\resizebox{\columnwidth}{!}{$D \xrightarrow{\text{ReLU}} \lfloor D/2 \rfloor \xrightarrow{\text{ReLU}} \lfloor D/4 \rfloor \xrightarrow{\text{Linear}} Z \xrightarrow{\text{ReLU}} \lfloor D/4 \rfloor \xrightarrow{\text{ReLU}} \lfloor D/2 \rfloor \xrightarrow{\text{Sigmoid}} D$}
 \end{equation}
 Dropout layers with rate $p = 0.10$ are placed after each hidden ReLU activation.
 
