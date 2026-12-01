@@ -287,8 +287,15 @@ ADT    & 0.95206 & 0.95175 & 0.95191* & 0.99936 & 0.99873 & 0.99905* & 0.99870 &
 }
 \end{table}
 
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{ucadt_benchmark_bars.png}
+\caption{Autonomous (zero-feedback) comparison of Precision, Recall, and $F_1$-score across Yahoo and SWaT. While ADT collapses to $0.0000$ without oracle labels, U-CADT achieves top $F_1$ on Yahoo ($0.2592$) and surpasses the Static baseline on SWaT ($0.7541$).}
+\label{fig:benchmark_bars}
+\end{figure*}
+
 \subsection{Performance Comparison Across Real-World Benchmarks}
-Table~\ref{tab:table2_reproduction} aligns our results directly with Table 2 of Yang et al.~\cite{yang2023adt}, while Table~\ref{tab:autonomous_ablation} audits all methods under realistic label-free test conditions.
+Table~\ref{tab:table2_reproduction} aligns our results directly with Table 2 of Yang et al.~\cite{yang2023adt}, while Table~\ref{tab:autonomous_ablation} and Fig.~\ref{fig:benchmark_bars} audit all methods under realistic label-free test conditions.
 
 On the **Yahoo A1Benchmark**, U-CADT achieves an $F_1$-score of **0.25924**, outperforming both the tuned Static baseline ($0.23612$) and DSPOT ($0.11777$). Most notably, U-CADT raises attack recall to **60.50%**—nearly doubling the Static baseline ($32.01\%$) and quadrupling DSPOT ($14.80\%$). Because Yahoo contains frequent non-stationary spikes across 67 independent web servers, lowering $\delta_t$ when $\mathcal{U}_t$ is tight allows U-CADT to catch subtle anomalies that fixed thresholds miss.
 
